@@ -1,4 +1,9 @@
+全网搜集规则 常规规则|https://raw.githubusercontent.com/flyhigherpi/merlinclash_clash_related/master/Rule_config/ZHANG.ini
 全网搜集规则 PharosPro无测速|https://subweb.s3.fr-par.scw.cloud/RemoteConfig/special/phaors.ini
+全网搜集规则 OoHHHHHHH|https://raw.githubusercontent.com/OoHHHHHHH/ini/master/config.ini
+全网搜集规则 CFW-TAP|https://raw.githubusercontent.com/OoHHHHHHH/ini/master/cfw-tap.ini
+全网搜集规则 lhl77全分组（定期更新）|https://raw.githubusercontent.com/lhl77/sub-ini/main/tsutsu-full.ini
+全网搜集规则 lhl77简易版（定期更新）|https://raw.githubusercontent.com/lhl77/sub-ini/main/tsutsu-mini-gfw.ini
 全网搜集规则 ConnersHua 神机规则 Outbound|https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/connershua_new.ini
 全网搜集规则 ConnersHua 神机规则 Inbound 回国专用|https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/connershua_backtocn.ini
 全网搜集规则 lhie1 洞主规则（使用 Clash 分组规则）|https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/lhie1_clash.ini
@@ -12,15 +17,20 @@
 全网搜集规则 DlerCloud Gold 李哥定制规则|https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/dlercloud_lige_gold.ini
 全网搜集规则 DlerCloud Silver 李哥定制规则|https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/dlercloud_lige_silver.ini
 全网搜集规则 ProxyStorage自用|https://unpkg.com/proxy-script/config/Clash/clash.ini
+全网搜集规则 ShellClash修改版规则 (by UlinoyaPed)|https://github.com/UlinoyaPed/ShellClash/raw/master/rules/ShellClash.ini
 各大机场规则 LinkCube|https://subweb.s3.fr-par.scw.cloud/RemoteConfig/customized/convenience.ini
+各大机场规则 咸鱼|https://raw.githubusercontent.com/SleepyHeeead/subconverter-config/master/remote-config/customized/xianyu.ini
 各大机场规则 CNIX|https://raw.githubusercontent.com/Mazeorz/airports/master/Clash/SSRcloud.ini
 各大机场规则 Nirvana|https://raw.githubusercontent.com/Mazetsz/ACL4SSR/master/Clash/config/V2rayPro.ini
 各大机场规则 V2Pro|https://raw.githubusercontent.com/Mazeorz/airports/master/Clash/V2Pro.ini
+各大机场规则 史迪仔-自动测速|https://raw.githubusercontent.com/Mazeorz/airports/master/Clash/Stitch.ini
 各大机场规则 史迪仔-负载均衡|https://raw.githubusercontent.com/Mazeorz/airports/master/Clash/Stitch-Balance.ini
+各大机场规则 Maying|https://raw.githubusercontent.com/SleepyHeeead/subconverter-config/master/remote-config/customized/maying.ini
 各大机场规则 Ytoo|https://subweb.s3.fr-par.scw.cloud/RemoteConfig/customized/ytoo.ini
 各大机场规则 NyanCAT|https://raw.githubusercontent.com/SleepyHeeead/subconverter-config/master/remote-config/customized/nyancat.ini
 各大机场规则 Nexitally|https://subweb.s3.fr-par.scw.cloud/RemoteConfig/customized/nexitally.ini
 各大机场规则 SoCloud|https://raw.githubusercontent.com/SleepyHeeead/subconverter-config/master/remote-config/customized/socloud.ini
+各大机场规则 ARK|https://raw.githubusercontent.com/SleepyHeeead/subconverter-config/master/remote-config/customized/ark.ini
 各大机场规则 N3RO|https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/n3ro_optimized.ini
 各大机场规则 Scholar|https://gist.githubusercontent.com/tindy2013/1fa08640a9088ac8652dbd40c5d2715b/raw/scholar_optimized.ini
 各大机场规则 Flowercloud|https://subweb.s3.fr-par.scw.cloud/RemoteConfig/customized/flower.ini
